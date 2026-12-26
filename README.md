@@ -7,7 +7,7 @@ A smart fridge and pantry tracker that uses AI to suggest meals from what you al
 - **Fridge & pantry tracking** — add items manually or scan a photo to auto-detect them
 - **AI meal suggestions** — Claude analyzes your current inventory and suggests 3 meals with step-by-step recipes and a shopping list for missing ingredients
 - **Dietary preferences** — set allergies and dislikes so suggestions always fit your needs
-- **Per-user data** — authenticate accounts keep your inventory and preferences private
+- **Per-user data** — authenticated accounts keep your inventory and preferences private
 - **Share your list** — invite anyone (by email, or just a link) to view your kitchen read-only, Google-Doc style. No account required to view.
 - **Live chat** — viewers and the list owner can chat in real time over WebSockets while looking at the shared list
 
